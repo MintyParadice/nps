@@ -62,7 +62,7 @@ export function alertTemplate(alert) {
 
 export function visitorCenterTemplate(center) {
   return `<li class="visitor-center">
-  <a href="visitor_center.html?id=${center.id}">${center.name}</a>
+  <a href="visitor-center.html?id=${center.id}">${center.name}</a>
   <p>${center.description}</p>
   <p>${center.directionsInfo}</p>
   </li>`;
